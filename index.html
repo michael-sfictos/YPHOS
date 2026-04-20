@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>YPHOS MFD</title>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell theme-dark">
+      <header id="app-header" class="app-header"></header>
+      <main id="app-main" class="app-main"></main>
+      <div id="app-modal" class="modal-root" aria-live="polite"></div>
+    </div>
+
+    <script src="./scripts/state.js"></script>
+    <script src="./scripts/router.js"></script>
+    <script src="./scripts/render/header.js"></script>
+    <script src="./scripts/render/zones.js"></script>
+    <script src="./scripts/render/scenes.js"></script>
+    <script src="./scripts/render/switching.js"></script>
+    <script src="./scripts/render/settings.js"></script>
+    <script src="./scripts/render/about.js"></script>
+    <script src="./scripts/render/modals.js"></script>
+    <script src="./scripts/app.js"></script>
+  </body>
+</html>

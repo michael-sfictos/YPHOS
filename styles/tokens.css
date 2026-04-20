@@ -1,0 +1,91 @@
+:root {
+  --font-body: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  --font-display: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --touch-size: 48px;
+
+  --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.14);
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.05), inset 0 -2px 0 rgba(0, 0, 0, 0.15);
+  --shadow-modal: 0 24px 48px rgba(0, 0, 0, 0.35);
+
+  --color-zone-blue: #22a8f3;
+  --color-zone-orange: #ff6b2e;
+  --color-zone-purple: #c22fe4;
+  --color-zone-warm: #f7ecb5;
+  --color-zone-green: #7bcf35;
+  --color-zone-cyan: #78d4ff;
+  --color-zone-white: #eceef6;
+
+  --state-success: #4acf7d;
+  --state-warning: #f4bf53;
+  --state-error: #ee4235;
+}
+
+.theme-dark {
+  --color-bg: #09060f;
+  --color-bg-elevated: #0d1117;
+  --color-bg-panel: #10141b;
+  --color-bg-muted: #1e2430;
+  --color-bg-subtle: #171c24;
+  --color-bg-active: #222835;
+  --color-bg-overlay: rgba(15, 17, 24, 0.74);
+
+  --color-text: #f4f5f8;
+  --color-text-muted: #b0b6c3;
+  --color-text-faint: #7f8695;
+  --color-text-inverse: #0d0f14;
+
+  --color-border: rgba(255, 255, 255, 0.11);
+  --color-border-strong: rgba(255, 255, 255, 0.2);
+  --color-surface-glow: rgba(255, 255, 255, 0.04);
+  --color-theme-bg: linear-gradient(180deg, #09060f 0%, #06040b 100%);
+  --color-hero-a: rgba(255, 197, 38, 0.55);
+  --color-hero-b: rgba(17, 204, 249, 0.6);
+}
+
+.theme-light {
+  --color-bg: #eef0f3;
+  --color-bg-elevated: rgba(255, 255, 255, 0.92);
+  --color-bg-panel: rgba(255, 255, 255, 0.9);
+  --color-bg-muted: rgba(225, 229, 235, 0.95);
+  --color-bg-subtle: rgba(255, 255, 255, 0.8);
+  --color-bg-active: rgba(229, 233, 238, 0.98);
+  --color-bg-overlay: rgba(120, 126, 138, 0.72);
+
+  --color-text: #11151d;
+  --color-text-muted: #515969;
+  --color-text-faint: #7e8594;
+  --color-text-inverse: #ffffff;
+
+  --color-border: rgba(16, 22, 35, 0.1);
+  --color-border-strong: rgba(16, 22, 35, 0.2);
+  --color-surface-glow: rgba(255, 255, 255, 0.65);
+  --color-theme-bg: linear-gradient(135deg, #eef0f3 0%, #dadde1 45%, #eff1f4 100%);
+  --color-hero-a: rgba(255, 184, 25, 0.52);
+  --color-hero-b: rgba(17, 176, 249, 0.42);
+}

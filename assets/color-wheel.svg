@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+  <defs>
+    <linearGradient id="yphosHue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff0054" />
+      <stop offset="18%" stop-color="#ff7a00" />
+      <stop offset="32%" stop-color="#ffd400" />
+      <stop offset="48%" stop-color="#28c840" />
+      <stop offset="66%" stop-color="#00b6ff" />
+      <stop offset="82%" stop-color="#6157ff" />
+      <stop offset="100%" stop-color="#ff00c7" />
+    </linearGradient>
+    <radialGradient id="yphosFill" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#d9ff59" />
+      <stop offset="72%" stop-color="#d9ff59" />
+      <stop offset="100%" stop-color="#d9ff59" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="url(#yphosHue)" stroke-width="18" />
+  <circle cx="50" cy="50" r="25" fill="url(#yphosFill)" />
+</svg>
