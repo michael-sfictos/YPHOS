@@ -45,7 +45,7 @@
       '<div class="stack">' +
       '<div class="switch-grid">' +
       cards.join("") +
-      '<button class="ghost-card" style="min-width:190px;" data-action="add-switch">' +
+      '<button class="ghost-card" data-action="add-switch">' +
       '<span class="ghost-plus">+</span><span>Set a new switch</span></button>' +
       "</div>" +
       "</div>" +

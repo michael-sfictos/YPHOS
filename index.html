@@ -19,6 +19,7 @@
   </head>
   <body>
     <div id="app" class="app-shell theme-dark">
+      <div id="light-rays-root" class="light-rays-root" aria-hidden="true"></div>
       <header id="app-header" class="app-header"></header>
       <main id="app-main" class="app-main"></main>
       <div id="app-modal" class="modal-root" aria-live="polite"></div>
@@ -34,5 +35,9 @@
     <script src="./scripts/render/about.js"></script>
     <script src="./scripts/render/modals.js"></script>
     <script src="./scripts/app.js"></script>
+    <script type="module">
+      import { initLightRays } from "./scripts/light-rays.js";
+      initLightRays();
+    </script>
   </body>
 </html>
