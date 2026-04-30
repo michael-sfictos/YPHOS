@@ -2,6 +2,16 @@
   var App = (window.YphosApp = window.YphosApp || {});
   var escapeHtml = App.util.escapeHtml;
 
+  function switchDisplayName(state, switchId) {
+    var i;
+    for (i = 0; i < state.switches.length; i += 1) {
+      if (state.switches[i].id === switchId) {
+        return state.switches[i].name;
+      }
+    }
+    return "Switch";
+  }
+
   function zoneName(state, zoneId) {
     var i;
     for (i = 0; i < state.zones.length; i += 1) {
@@ -168,6 +178,19 @@
     );
   }
 
+  function switchSettingsBody(state, modal) {
+    return (
+      '<div class="modal-body">' +
+      '<div class="stack" style="gap:12px;">' +
+      '<p style="margin:0;line-height:1.5;color:inherit;">Detailed controls for <strong>' +
+      escapeHtml(switchDisplayName(state, modal.switchId)) +
+      "</strong> will appear here.</p>" +
+      '<button class="button-pill is-ghost" style="width:100%;" data-action="close-modal">Close</button>' +
+      "</div>" +
+      "</div>"
+    );
+  }
+
   function sceneActionsBody(modal) {
     return (
       '<div class="modal-body">' +
@@ -238,6 +261,11 @@
       copy = "This cannot be undone.";
       compact = true;
       content = deleteSceneBody(state, modal);
+    } else if (modal.type === "switch-settings") {
+      title = switchDisplayName(state, modal.switchId) + " settings";
+      copy = "Configure schedules and behavior for this switch.";
+      compact = true;
+      content = switchSettingsBody(state, modal);
     }
 
     return (

@@ -59,7 +59,9 @@
   App.renderHeader = function (state) {
     return (
       '<div class="topbar">' +
-      '<div class="brand">YPHOS</div>' +
+      '<div class="brand">' +
+      '<img class="brand-logo" src="./assets/yphos-logo.svg" width="145" height="32" alt="YPHOS" />' +
+      "</div>" +
       '<div class="topbar-center">' +
       mainTabs(state) +
       "</div>" +

@@ -66,6 +66,39 @@
   --color-theme-bg: #09060f;
   --color-hero-a: rgba(255, 197, 38, 0.55);
   --color-hero-b: rgba(17, 204, 249, 0.6);
+
+  /* Switch cards — Figma YPHOS MFD (dark) */
+  --switch-shell-bg: #22262f;
+  --switch-shell-border: #22262f;
+  --switch-panel-on-bg: #0c0e12;
+  --switch-panel-on-border: #22262f;
+  --switch-panel-off-bg: #13161b;
+  --switch-panel-off-border: #22262f;
+  --switch-title-on: #f7f7f7;
+  --switch-title-off: #85888e;
+  --switch-footer-label: #94979c;
+  --switch-toggle-off: #22262f;
+  --switch-toggle-on: #78703e;
+
+  /* Scene cards — Figma YPHOS MFD (2280:3539, dark) */
+  --scene-card-bg: #0c0e12;
+  --scene-card-border: #22262f;
+  --scene-card-shadow: 0 1px 1px rgba(255, 255, 255, 0);
+  --scene-title-active: #f7f7f7;
+  --scene-title-inactive: #85888e;
+  --scene-meta-active: #94979c;
+  --scene-meta-inactive: #373a41;
+  --scene-radio-on-fill: #ececed;
+  --scene-radio-on-border: rgba(255, 255, 255, 0.12);
+  --scene-radio-on-inner: #252b37;
+  --scene-radio-off-fill: #0c0e12;
+  --scene-radio-off-border: #85888e;
+  --scene-radio-off-inner: #85888e;
+  --scene-settings-bg: #0c0e12;
+  --scene-settings-border: #85888e;
+  --scene-settings-icon: #cecfd2;
+  --scene-btn-drop: 0 1px 2px rgba(255, 255, 255, 0);
+  --scene-btn-inset: inset 0 0 0 1px rgba(12, 14, 18, 0.18), inset 0 -2px 0 0 rgba(12, 14, 18, 0.05);
 }
 
 .theme-light {
@@ -88,4 +121,37 @@
   --color-theme-bg: #ffffff;
   --color-hero-a: rgba(255, 184, 25, 0.52);
   --color-hero-b: rgba(17, 176, 249, 0.42);
+
+  /* Switch cards — Figma YPHOS MFD (light) */
+  --switch-shell-bg: #f5f5f5;
+  --switch-shell-border: #e9eaeb;
+  --switch-panel-on-bg: #ffffff;
+  --switch-panel-on-border: #e9eaeb;
+  --switch-panel-off-bg: #fdfdfd;
+  --switch-panel-off-border: #f5f5f5;
+  --switch-title-on: #181d27;
+  --switch-title-off: #717680;
+  --switch-footer-label: #535862;
+  --switch-toggle-off: #f5f5f5;
+  --switch-toggle-on: #78703e;
+
+  /* Scene cards — Figma YPHOS MFD (2280:3539, light) */
+  --scene-card-bg: #ffffff;
+  --scene-card-border: #e9eaeb;
+  --scene-card-shadow: 0 1px 1px rgba(10, 13, 18, 0.05);
+  --scene-title-active: #181d27;
+  --scene-title-inactive: #717680;
+  --scene-meta-active: #535862;
+  --scene-meta-inactive: #d5d7da;
+  --scene-radio-on-fill: #252b37;
+  --scene-radio-on-border: rgba(255, 255, 255, 0.12);
+  --scene-radio-on-inner: #ffffff;
+  --scene-radio-off-fill: #ffffff;
+  --scene-radio-off-border: #d5d7da;
+  --scene-radio-off-inner: #a0a5ad;
+  --scene-settings-bg: #ffffff;
+  --scene-settings-border: #d5d7da;
+  --scene-settings-icon: #181d27;
+  --scene-btn-drop: 0 1px 2px rgba(10, 13, 18, 0.05);
+  --scene-btn-inset: inset 0 0 0 1px rgba(10, 13, 18, 0.18), inset 0 -2px 0 0 rgba(10, 13, 18, 0.05);
 }

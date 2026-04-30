@@ -55,7 +55,7 @@
       row("Panel mode", state.settings.panelMode) +
       "</div>" +
       "</article>" +
-      '<article class="settings-card">' +
+      '<article class="settings-card settings-card--full">' +
       '<div class="settings-title">Connectivity</div>' +
       '<div class="status-inline" style="margin-top:16px;"><span class="status-dot is-success"></span><span class="meta">Connected to ' +
       escapeHtml(state.device.name) +
@@ -73,12 +73,6 @@
       '<span class="tag">Switches ' +
       state.switches.length +
       "</span>" +
-      "</div>" +
-      "</article>" +
-      '<article class="settings-card">' +
-      '<div class="settings-title">Roadmap placeholders</div>' +
-      '<div class="tag-row">' +
-      '<span class="tag">Diagnostics</span><span class="tag">Relay mapping</span><span class="tag">Brightness curve</span><span class="tag">MFD integration notes</span>' +
       "</div>" +
       "</article>" +
       "</div>" +

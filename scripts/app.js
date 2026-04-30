@@ -361,6 +361,11 @@
       deleteScene(actionNode.getAttribute("data-scene-id"));
     } else if (action === "toggle-switch") {
       toggleSwitch(actionNode.getAttribute("data-switch-id"));
+    } else if (action === "open-switch-settings") {
+      setModal({
+        type: "switch-settings",
+        switchId: actionNode.getAttribute("data-switch-id")
+      });
     } else if (action === "toggle-setting") {
       toggleSetting(actionNode.getAttribute("data-setting-key"));
     } else if (action === "add-switch") {
